@@ -4,11 +4,11 @@ Full-screen image and video playback from a Linux virtual console, a YHWH Shadda
 
 ## Run
 
-Use Bash and mpv 0.40 or later with Lua and support for either DRM or X11. Run `./vision` from the active Linux console, its Shaddai shell, or an X11 session such as Benammon. You can also link the launcher into a directory on your `PATH`.
+Use Bash and mpv 0.40 or later with Lua and support for either DRM or X11. Run `./vision` from the active Linux console, its Shaddai shell, or an X11 session such as Benammon. From the Vision checkout, you can link the launcher into a directory on your `PATH`.
 
 ```sh
 mkdir -p ~/.local/bin
-ln -s "$HOME/root/src/the-third-mountain/vision/vision" ~/.local/bin/vision
+ln -s "$PWD/vision" ~/.local/bin/vision
 ```
 
 ```sh
